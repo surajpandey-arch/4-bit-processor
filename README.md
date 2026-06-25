@@ -51,4 +51,4 @@ NOT : ~0 = 15
 
 ## Author
 
-Priyanshu Rai
+Suraj Pandey
